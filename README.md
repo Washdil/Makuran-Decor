@@ -29,7 +29,7 @@ Checked at 360px, 768px, and 1200px. Below 480px the navbar stacks and the hero 
 
 ## Live site
 
-[link here once deployed]
+https://washdil.github.io/Makuran-Decor/
 
 ## Screenshots
 
