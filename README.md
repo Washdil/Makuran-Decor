@@ -17,8 +17,8 @@ Plain HTML and CSS. CSS variables for color and type, Flexbox for the navbar, CS
 Open `index.html` directly in a browser, or use the Live Server extension in VS Code if you want auto-reload on save.
 
 ```
-git clone https://github.com/yourusername/week1-business-website.git
-cd week1-business-website
+git clone https://github.com/Washdil/Makuran-Decor.git
+cd Makuran-Decor
 ```
 
 No install step, no build tool, no dependencies.
@@ -33,5 +33,4 @@ Checked at 360px, 768px, and 1200px. Below 480px the navbar stacks and the hero 
 
 ## Screenshots
 
-![Home page](images/screenshot-home.png)
-![Contact page](images/screenshot-contact.png)
+
