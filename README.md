@@ -33,4 +33,5 @@ Checked at 360px, 768px, and 1200px. Below 480px the navbar stacks and the hero 
 
 ## Screenshots
 
-
+![Home page](/images/screenshot-home.png)
+![Contact page](/images/screenshot-contact.png)
